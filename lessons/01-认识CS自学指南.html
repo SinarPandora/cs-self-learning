@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 1 节 · 认识 CS 自学指南</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-lesson-id="01">
+  <div class="container">
+    <div class="topbar">
+      <a href="index.html">← 课程目录</a>
+      <span class="badge">第 1 节 / 共 14 节</span>
+    </div>
+
+    <h1>认识 CS 自学指南</h1>
+    <p class="lead">
+      在翻开任何一门硬核课程之前，先弄清「这本书是什么、能帮你什么、和其他教程有何不同」。
+      本节是整个学习路线的地基。
+    </p>
+
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>本节学习进度</span>
+        <span id="lesson-progress-pct">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="lesson-progress-fill"></div>
+      </div>
+    </div>
+
+    <nav class="card">
+      <strong>本节目录</strong>
+      <ul class="toc">
+        <li><a href="#what">1. 项目是什么</a></li>
+        <li><a href="#why">2. 为什么需要它</a></li>
+        <li><a href="#structure">3. 内容结构一览</a></li>
+        <li><a href="#dream">4. 梦开始的地方：CS61A</a></li>
+        <li><a href="#quiz">5. 互动测验</a></li>
+        <li><a href="#checklist">6. 本节清单</a></li>
+      </ul>
+    </nav>
+
+    <!-- Section 1 -->
+    <h2 id="what">1. 项目是什么</h2>
+    <p>
+      <strong>CS 自学指南</strong>（<a href="https://csdiy.wiki" target="_blank" rel="noopener">csdiy.wiki</a>）
+      是北大本科生 <strong>PKUFlyingPig</strong> 在多年自学经历基础上整理的开源学习地图。
+      它不是某一门课的讲义，而是：
+    </p>
+    <div class="card">
+      <ul>
+        <li><strong>课程搜索引擎</strong>：按方向汇总 MIT、Berkeley、CMU、Stanford 等名校开源课</li>
+        <li><strong>自学攻略</strong>：每门课的特点、难度、作业建议与踩坑经验</li>
+        <li><strong>培养方案替代品</strong>：作者用约 2–3 年自学，覆盖了国内本科 CS 培养方案的大部分内容</li>
+      </ul>
+    </div>
+
+    <button class="reveal-btn" data-reveal="reveal-goal" data-show-text="💡 点击展开：作者的终极目标" data-hide-text="收起">
+      💡 点击展开：作者的终极目标
+    </button>
+    <div class="reveal-content" id="reveal-goal">
+      <p>作者希望一个<strong>刚接触计算机的小白</strong>，能凭借这些开源资源，在 2–3 年内成长为：</p>
+      <ul>
+        <li>数学与代码功底扎实</li>
+        <li>做过数十个千行级 Project</li>
+        <li>掌握多种主流语言（C/C++/Java/Python/Go/Rust 等）</li>
+        <li>对算法、系统、网络、AI、数据库、图形学等方向均有涉猎</li>
+      </ul>
+      <p>无论就业还是科研，都有相当的竞争力。—— 野心很大，但地图是真实走过的路径。</p>
+    </div>
+
+    <!-- Section 2 -->
+    <h2 id="why">2. 为什么需要它</h2>
+    <p>自学 CS 的痛点，作者在序言里写得很直白：</p>
+    <div class="card highlight">
+      <blockquote>
+        课程繁多不知如何选择，资料零散甚至残缺，作业难度不知深浅，课内任务还需要花时间应付……
+        好课虽多，却只能在收藏夹里吃灰。
+      </blockquote>
+    </div>
+    <p>这本指南要解决的，就是<strong>选什么课、按什么顺序学、怎么避坑</strong>。</p>
+
+    <p>和传统路径对比：</p>
+    <table style="width:100%; border-collapse:collapse; font-size:0.95rem;">
+      <thead>
+        <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
+          <th style="text-align:left; padding:0.5rem;">维度</th>
+          <th style="text-align:left; padding:0.5rem;">传统课堂</th>
+          <th style="text-align:left; padding:0.5rem;">CS 自学指南路线</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
+          <td style="padding:0.5rem;">节奏</td>
+          <td style="padding:0.5rem; color:var(--text-muted);">跟班级统一进度</td>
+          <td style="padding:0.5rem;">可倍速、可反复回看</td>
+        </tr>
+        <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
+          <td style="padding:0.5rem;">课程质量</td>
+          <td style="padding:0.5rem; color:var(--text-muted);">因校因师而异</td>
+          <td style="padding:0.5rem;">精选全球顶尖开源课</td>
+        </tr>
+        <tr>
+          <td style="padding:0.5rem;">语言</td>
+          <td style="padding:0.5rem; color:var(--text-muted);">多为中文</td>
+          <td style="padding:0.5rem;">多为英文（门槛，也是能力）</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Section 3 -->
+    <h2 id="structure">3. 内容结构一览</h2>
+    <p>打开 <a href="https://csdiy.wiki" target="_blank" rel="noopener">csdiy.wiki</a> 左侧导航，大致分为这些模块。先建立全局感，后面各节会逐个深入。</p>
+
+    <div class="match-grid" data-match data-pairs='[["a","1"],["b","2"],["c","3"],["d","4"]]'>
+      <p style="grid-column:1/-1; color:var(--text-muted); font-size:0.9rem;">
+        🎮 <strong>小游戏</strong>：点击左侧术语，再点击右侧对应说明，全部配对成功即过关。
+      </p>
+      <div class="match-pair">
+        <div class="match-term" data-id="a">使用指南</div>
+        <div class="match-def" data-id="3">数学、编程、系统、AI 等课程地图</div>
+      </div>
+      <div class="match-pair">
+        <div class="match-term" data-id="b">必学工具</div>
+        <div class="match-def" data-id="1">按你的阶段（新生/在职/深耕）选路径</div>
+      </div>
+      <div class="match-pair">
+        <div class="match-term" data-id="c">CS 学习规划</div>
+        <div class="match-def" data-id="2">Git、Vim、Docker、LaTeX 等效率工具</div>
+      </div>
+      <div class="match-pair">
+        <div class="match-term" data-id="d">课程分支</div>
+        <div class="match-def" data-id="4">OS、网络、数据库、ML、图形学……</div>
+      </div>
+    </div>
+
+    <button class="reveal-btn" data-reveal="reveal-nav" data-show-text="📂 查看完整分支列表（节选）" data-hide-text="收起">
+      📂 查看完整分支列表（节选）
+    </button>
+    <div class="reveal-content" id="reveal-nav">
+      <p>wiki 中除入门模块外，还包括（节选）：</p>
+      <ul>
+        <li>数学基础 / 数学进阶</li>
+        <li>编程入门（Python、C、C++、Java、Rust、函数式）</li>
+        <li>数据结构与算法、软件工程</li>
+        <li>计算机系统基础、体系结构、操作系统</li>
+        <li>计算机网络、数据库、编译原理</li>
+        <li>人工智能、机器学习、深度学习、深度生成模型</li>
+        <li>Web 开发、图形学、系统安全、分布式……</li>
+      </ul>
+      <p>同一方向常有多校课程可选，便于<strong>博采众长</strong>。</p>
+    </div>
+
+    <!-- Section 4 -->
+    <h2 id="dream">4. 梦开始的地方：CS61A</h2>
+    <p>
+      作者的自学转折点是 Berkeley 的 <a href="https://cs61a.org/" target="_blank" rel="noopener">CS61A</a>。
+      如果你完全零基础，官方 wiki 也推荐从这里感受「好的 CS 课长什么样」。
+    </p>
+    <div class="card">
+      <h3 style="margin-top:0">一门好课通常具备</h3>
+      <ul>
+        <li><strong>独立课程网站</strong>：schedule、slides、作业、评分标准一目了然</li>
+        <li><strong>配套开源教材</strong>：如 <em>Composing Programs</em></li>
+        <li><strong>分层作业</strong>：lab → homework → 千行级 project，且有自动评测</li>
+        <li><strong>Discussion</strong>：助教讲解难点，习题规范</li>
+      </ul>
+    </div>
+    <p>
+      第 7 节会专门带你入门 CS61A；现在只需记住：<strong>自学指南帮你找的就是这种质量的课</strong>。
+    </p>
+
+    <!-- Quiz -->
+    <h2 id="quiz">5. 互动测验</h2>
+
+    <div class="quiz card" data-answer="1">
+      <div class="quiz-question">Q1. CS 自学指南最核心的定位是什么？</div>
+      <div class="quiz-options">
+        <div class="quiz-option">A. 一门完整的 Python 视频课</div>
+        <div class="quiz-option">B. 精选全球开源 CS 课程的学习地图与攻略</div>
+        <div class="quiz-option">C. 国内高校培养方案的官方复刻</div>
+        <div class="quiz-option">D. 只面向北大学生的内部资料</div>
+      </div>
+      <button class="btn btn-primary quiz-submit" style="margin-top:1rem;" disabled>提交答案</button>
+      <div class="quiz-feedback" data-ok="正确！它本质是「课程搜索引擎 + 自学攻略」。" data-err="提示：想想 README 里说的「课程搜索引擎」。"></div>
+    </div>
+
+    <div class="quiz card" data-answer="2">
+      <div class="quiz-question">Q2. 作者推荐零基础同学感受「好课」的第一站是？</div>
+      <div class="quiz-options">
+        <div class="quiz-option">A. CMU 15-445 数据库</div>
+        <div class="quiz-option">B. MIT 6.824 分布式</div>
+        <div class="quiz-option">C. UC Berkeley CS61A</div>
+        <div class="quiz-option">D. Stanford CS229 机器学习</div>
+      </div>
+      <button class="btn btn-primary quiz-submit" style="margin-top:1rem;" disabled>提交答案</button>
+      <div class="quiz-feedback" data-ok="没错！CS61A 是作者「梦开始的地方」。" data-err="回顾上文「梦开始的地方」一节。"></div>
+    </div>
+
+    <div class="quiz card" data-answer="0">
+      <div class="quiz-question">Q3. 自学相比课堂，作者认为最大的好处之一是？</div>
+      <div class="quiz-options">
+        <div class="quiz-option">A. 可以完全按自己的进度调整学习速度</div>
+        <div class="quiz-option">B. 不需要做任何作业</div>
+        <div class="quiz-option">C. 所有课程都有中文字幕</div>
+        <div class="quiz-option">D. 比课堂轻松，不需要自律</div>
+      </div>
+      <button class="btn btn-primary quiz-submit" style="margin-top:1rem;" disabled>提交答案</button>
+      <div class="quiz-feedback" data-ok="对！难点可以反复看，会的可以倍速跳过。" data-err="自律其实是自学的难点之一，再读读「自学的好处」。"></div>
+    </div>
+
+    <!-- Checklist -->
+    <h2 id="checklist">6. 本节清单</h2>
+    <p>勾选全部项后，即可标记本节完成。</p>
+    <div class="card">
+      <ul class="checklist" id="lesson-checklist">
+        <li>
+          <input type="checkbox" id="c1">
+          <label for="c1">我访问了 <a href="https://csdiy.wiki" target="_blank" rel="noopener">csdiy.wiki</a>，浏览了左侧导航结构</label>
+        </li>
+        <li>
+          <input type="checkbox" id="c2">
+          <label for="c2">我阅读了仓库 <a href="https://github.com/PKUFlyingPig/cs-self-learning/blob/master/README.md" target="_blank" rel="noopener">README</a> 或 wiki 前言，理解项目目标</label>
+        </li>
+        <li>
+          <input type="checkbox" id="c3">
+          <label for="c3">我知道 CS61A 是推荐的零基础体验课，并打开了 <a href="https://cs61a.org/" target="_blank" rel="noopener">cs61a.org</a></label>
+        </li>
+        <li>
+          <input type="checkbox" id="c4">
+          <label for="c4">我完成了本节全部测验</label>
+        </li>
+      </ul>
+    </div>
+
+    <button class="btn btn-primary" id="complete-lesson" disabled style="margin-top:1rem;">
+      标记本节完成
+    </button>
+
+    <div class="nav-lesson">
+      <a href="index.html" class="btn btn-secondary">← 返回目录</a>
+      <span class="btn btn-secondary" style="opacity:0.5; cursor:not-allowed;">下一节：找到你的学习路径（即将开放）→</span>
+    </div>
+
+    <p class="footer-note">
+      延伸阅读：<a href="https://csdiy.wiki" target="_blank" rel="noopener">wiki 前言</a> ·
+      <a href="https://csdiy.wiki/使用指南/" target="_blank" rel="noopener">使用指南</a>
+    </p>
+  </div>
+  <script src="assets/lesson.js"></script>
+</body>
+</html>

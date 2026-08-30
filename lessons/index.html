@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CS 自学指南 · 互动学习课</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .hero {
+      text-align: center;
+      padding: 2rem 0 1rem;
+    }
+    .hero img {
+      max-width: 320px;
+      width: 100%;
+      border-radius: var(--radius);
+      margin-bottom: 1.5rem;
+    }
+    .phase-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-2);
+      margin: 2rem 0 0.75rem;
+      font-weight: 700;
+    }
+    .lesson-link {
+      display: block;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--radius);
+      color: inherit;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .lesson-link:hover {
+      border-color: rgba(94,179,246,0.4);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+    .lesson-link.locked {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+    .lesson-link .meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+    }
+    .lesson-grid {
+      display: grid;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <img src="../docs/images/title.png" alt="CS 自学指南" onerror="this.style.display='none'">
+      <span class="badge">互动学习课 · 由浅入深</span>
+      <h1>CS 自学指南学习路线</h1>
+      <p class="lead">
+        面向零基础到进阶的自学者，把 <a href="https://csdiy.wiki" target="_blank" rel="noopener">csdiy.wiki</a>
+        这本开源指南拆成可互动的课程。每节约 20–40 分钟，含小测验与动手任务。
+      </p>
+    </div>
+
+    <div class="card highlight">
+      <h3 style="margin-top:0">学习建议</h3>
+      <ul>
+        <li>按顺序完成各节；完成清单后点击「标记本节完成」</li>
+        <li>每节末尾会指向 wiki 中的对应章节，便于深入阅读</li>
+        <li>进度保存在浏览器本地，换设备需重新开始</li>
+      </ul>
+    </div>
+
+    <p class="phase-label">第一阶段 · 入门与导航（第 1–3 节）</p>
+    <div class="lesson-grid">
+      <a href="01-认识CS自学指南.html" class="lesson-link" data-lesson-id="01">
+        <strong>第 1 节 · 认识 CS 自学指南</strong>
+        <div class="meta">项目是什么、为谁而写、如何开始自学 → 约 25 分钟</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="02">
+        <strong>第 2 节 · 找到你的学习路径</strong>
+        <div class="meta">初入校园 / 删繁就简 / 心有所属 三种读者画像 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="03">
+        <strong>第 3 节 · 自学的方法论</strong>
+        <div class="meta">好处、挑战、自律与社群 → 即将开放</div>
+      </a>
+    </div>
+
+    <p class="phase-label">第二阶段 · 工具与习惯（第 4–6 节）</p>
+    <div class="lesson-grid">
+      <a href="#" class="lesson-link locked" data-lesson-id="04">
+        <strong>第 4 节 · 命令行与开发环境</strong>
+        <div class="meta">终端、编辑器、环境配置 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="05">
+        <strong>第 5 节 · Git 与 GitHub</strong>
+        <div class="meta">版本控制与开源协作 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="06">
+        <strong>第 6 节 · 高效工作流</strong>
+        <div class="meta">MIT Missing Semester 精华 → 即将开放</div>
+      </a>
+    </div>
+
+    <p class="phase-label">第三阶段 · 编程与数学基础（第 7–10 节）</p>
+    <div class="lesson-grid">
+      <a href="#" class="lesson-link locked" data-lesson-id="07">
+        <strong>第 7 节 · 编程入门：从 CS61A 开始</strong>
+        <div class="meta">Python、计算思维、第一个 Project → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="08">
+        <strong>第 8 节 · 写出优雅的代码</strong>
+        <div class="meta">模块化、测试、软件构造思想 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="09">
+        <strong>第 9 节 · 数学基础</strong>
+        <div class="meta">微积分、线代、信息论入门 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="10">
+        <strong>第 10 节 · 数据结构与算法导览</strong>
+        <div class="meta">CS 核心课地图 → 即将开放</div>
+      </a>
+    </div>
+
+    <p class="phase-label">第四阶段 · 系统与专业纵深（第 11 节起）</p>
+    <div class="lesson-grid">
+      <a href="#" class="lesson-link locked" data-lesson-id="11">
+        <strong>第 11 节 · 计算机系统：CSAPP 之路</strong>
+        <div class="meta">程序、内存、并发 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="12">
+        <strong>第 12 节 · 网络、操作系统、数据库</strong>
+        <div class="meta">三大系统课选型 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="13">
+        <strong>第 13 节 · AI / ML 学习路线</strong>
+        <div class="meta">从 CS50 AI 到深度学习 → 即将开放</div>
+      </a>
+      <a href="#" class="lesson-link locked" data-lesson-id="14">
+        <strong>第 14 节 · 贡献与毕业</strong>
+        <div class="meta">如何回馈社区、定制你的地图 → 即将开放</div>
+      </a>
+    </div>
+
+    <p class="footer-note">
+      基于 <a href="https://github.com/PKUFlyingPig/cs-self-learning">PKUFlyingPig/cs-self-learning</a> 制作 ·
+      课程内容与 wiki 同步更新
+    </p>
+  </div>
+  <script src="assets/lesson.js"></script>
+</body>
+</html>
